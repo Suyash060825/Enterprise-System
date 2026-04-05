@@ -1,0 +1,13 @@
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0
+langchain==0.2.16
+langchain-community==0.2.16
+pypdf==4.3.1
+python-docx==1.1.2
+numpy==1.26.4
+pandas==2.2.2
+streamlit==1.37.1
+transformers==4.44.2
+torch==2.4.0
+anthropic==0.34.2
+python-dateutil==2.9.0
